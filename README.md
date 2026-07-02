@@ -148,7 +148,7 @@ Models used:
 
 ## 👨‍💻 Author
 
-Karthik C
+Dhruti N
 
 ---
 
